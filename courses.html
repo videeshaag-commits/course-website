@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Courses</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav>
+  <h2>LearnDepth</h2>
+  <a href="dashboard.html">Dashboard</a>
+  <button onclick="toggleDarkMode()">🌙</button>
+</nav>
+
+<input type="text" id="search" placeholder="Search..." onkeyup="searchCourses()">
+
+<div id="courseList">
+
+  <div class="course">
+    <h3 onclick="viewCourse('Web Development')">Web Development</h3>
+    <button onclick="addToWishlist('Web Development')">❤️ Save</button>
+  </div>
+
+  <div class="course">
+    <h3 onclick="viewCourse('Python Programming')">Python Programming</h3>
+    <button onclick="addToWishlist('Python Programming')">❤️ Save</button>
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
